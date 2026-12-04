@@ -1,4 +1,5 @@
 import { Arrow, SiteFooter, SiteHeader } from "../components/SiteChrome";
+import StoryReader from "../components/StoryReader";
 import { team } from "../components/team";
 
 export default function Home() {
@@ -24,22 +25,7 @@ export default function Home() {
 <div className="pf-row">
 <div className="pf-head"><p className="section-kicker">01 · ORAL LANGUAGE &amp; COMPREHENSION</p><h3>Stories become conversations.</h3></div>
 <p className="pf-text">Students use text structure and comprehension strategies while a conversational agent checks understanding, supports inferencing, and builds language.</p>
-<div className="showcase-grid pf-media">
-<figure className="showcase-card">
-<div className="showcase-media">
-<img className="lang-en" src="/platform/story-preview.png" alt="Illustrated storybook page used for interactive co-reading" />
-<div className="lang-es showcase-placeholder" role="img" aria-label="Spanish version coming soon"><span>ES</span><p>Versión en español próximamente</p><small>Spanish screenshot coming soon</small></div>
-</div>
-<figcaption><span className="lang-en">Interactive Storybooks</span><span className="lang-es">Cuentos interactivos</span></figcaption>
-</figure>
-<figure className="showcase-card">
-<div className="showcase-media">
-<img className="lang-en" src="/platform/dialogue-preview.jpg" alt="Conversation interface with comprehension, inferencing, and language-building prompts" />
-<div className="lang-es showcase-placeholder" role="img" aria-label="Spanish version coming soon"><span>ES</span><p>Versión en español próximamente</p><small>Spanish screenshot coming soon</small></div>
-</div>
-<figcaption><span className="lang-en">Guided Conversations</span><span className="lang-es">Conversaciones guiadas</span></figcaption>
-</figure>
-</div>
+<StoryReader />
 </div>
 <div className="pf-row">
 <div className="pf-head"><p className="section-kicker">02 · DECODING</p><h3>Practice from sounds to connected text.</h3></div>
